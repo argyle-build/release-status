@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:12:56.849Z",
+  "generated_at": "2026-12-31T08:18:22.923Z",
   "Argylebuild/ML2-Installer": {
     "tag_name": "v2.3.2",
     "name": "Argyle Build for Magic Leap 2 v2.3.2",
@@ -8,17 +8,17 @@
     "html_url": "https://github.com/Argylebuild/ML2-Installer/releases/tag/v2.3.2"
   },
   "Argylebuild/Revit-Installer": {
-    "tag_name": "v2.2.0",
-    "name": "Argyle Revit Plugin v2.2.0",
-    "published_at": "2026-08-03T21:47:28Z",
-    "body": "## What's New\n\n# Release Notes - v2.0.6\n\n- **Improved Project Management**: The user interface now hides projects you don't have write access to, reducing confusion and streamlining project selection\n- **Enhanced CAD Import**: Added comprehensive line handling and improved support for CAD file imports\n- **Better Data Export**: Texture support now included in exports, providing more complete model representation\n- **Bug Fixes**: Resolved issues with duplicate API data and improved compatibility with older project manifests\n\n## Changes since v2.0.5\n\n- Matching navis in submodule (1578bea)\n- Dedicated revit signer (087d837)\n- fixed doubles in api data (b1b337a)\n- old bug fix. Still testing textures (8648bc4)\n- added texture to export (c1b8047)\n- lines round 2 for CAD import added. (b7669f9)\n- added line handling (0abb308)\n- updating to latest (deb889b)\n- preventing error from confusing old manifests (5379a5f)\n- Bump actions/checkout from 6 to 7 (068bd7b)\n- user interface no longer lists project that can't be written to (8f32485)",
-    "html_url": "https://github.com/Argylebuild/Revit-Installer/releases/tag/v2.2.0"
+    "tag_name": "v2.4.0",
+    "name": "Argyle Revit Plugin v2.4.0",
+    "published_at": "2026-12-31T08:03:43Z",
+    "body": "## What's New\n\n# v2.3.0 Release Notes\n\n- **Improved 3D model import handling** – Fixed positioning issues when importing files with both 3D geometry and line data (such as SketchUp models) and resolved position errors in Revit imports\n- **Expanded software compatibility** – Added support for Revit 2027 and updated spatial data standards for better integration with AR applications\n- **Enhanced QR code reliability** – Corrected QR code rotation detection to improve on-site scanning accuracy\n\n## Changes since v2.2.0\n\n- fixing QR rotation flagging and tests (c0b898a)\n- removed unnecessary test stuff. (8c5ae7b)\n- oops fixed version typo (772cb5c)\n- fixed when imports have both 3d and lines to not mess up positions (like sketchup) (3ce0d71)\n- merging api spatial data versions (762b645)\n- fixed spatial data standard local. needs to merrge. (d1d90bc)\n- added compatibility for the new spatial standards. Tested. Testing needs to be removed. (fe28c3e)\n- updated api consumer to match AR apps (b55eebf)\n- added support for Revit 2027, removed <2024 (79ac560)\n- added beta prod releases (973a4bf)\n- fixed position scramble in revit (08188a0)\n- first draft implementation (eecece8)",
+    "html_url": "https://github.com/Argylebuild/Revit-Installer/releases/tag/v2.4.0"
   },
   "Argylebuild/Navisworks-Installer": {
-    "tag_name": "v2.3.0",
-    "name": "Argyle Navisworks Add-in v2.3.0",
-    "published_at": "2026-10-28T06:45:47Z",
-    "body": "## What's New\n\n# Release Notes v2.3.0\n\n- **Enhanced Security**: Two-factor authentication (2FA) and Google Login now available for improved account protection\n- **Improved Performance**: Optimized geometry caching and mesh handling for faster processing of complex models\n- **Better Model Export**: Fixed sparse export functionality to ensure complete and reliable file output\n\n## Changes since v2.2.1\n\n- updated the api consumer to match latest (9d15b41)\n- Free the geometry cache after each partition; document the oversized-mesh fix (aceb716)\n- Split oversized element meshes into several primitives; upload every written .bin (e3a5c76)\n- caught up to same code backends (a5f466b)\n- 2fa and google loging added. 2fa successfully tested. (ef3c376)\n- build dev and prod both and put them in private release (02144c0)\n- cicd with automated signing (6d97367)\n- Setup 2027 (768963d)\n- added model pipeline roadmap docs (86130cf)\n- sparse export fix tested. looking pretty good. (2d09728)",
-    "html_url": "https://github.com/Argylebuild/Navisworks-Installer/releases/tag/v2.3.0"
+    "tag_name": "v2.4.0",
+    "name": "Argyle Navisworks Add-in v2.4.0",
+    "published_at": "2026-12-31T06:08:14Z",
+    "body": "## What's new since v2.3.0\n\n- **Bucket sharing and colors:** You can now share bucket lists, color the model by bucket to see what each bucket contains, choose from more color options, and rename or clear buckets more reliably.\n- **Accurate positions far from origin:** Objects in models far from the origin no longer shift by up to a couple of centimeters.\n- **Faster, clearer exports and uploads:** Better default optimization settings and caching speed up exports, and uploads now show the file size, a confirmation and progress feedback, along with fixes to the project list.\n- **Export fixes:** Exports with negative scale, CAD exports whose center falls outside the crop box, and stray surfaces appearing in line geometry now work correctly.\n- **Links to AR photos:** You can now follow links to AR photos in the Argyle portal.\n",
+    "html_url": "https://github.com/Argylebuild/Navisworks-Installer/releases/tag/v2.4.0"
   }
 }
